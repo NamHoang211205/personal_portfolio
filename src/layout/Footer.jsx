@@ -1,4 +1,5 @@
 import { GithubIcon, LinkedinIcon } from "lucide-react";
+import { Link } from "react-router";
 
 const socialLinks = [
   { icon: GithubIcon, href: "https://github.com/NamHoang211205", label: "GitHub" },
@@ -6,10 +7,12 @@ const socialLinks = [
 ];
 
 const footerLinks = [
-  { href: "#about", label: "About" },
-  { href: "#projects", label: "Projects" },
-  { href: "#experience", label: "Experience" },
-  { href: "#contact", label: "Contact" },
+  { to: "/ai-data", label: "AI & Data" },
+  { to: "/software", label: "Software" },
+  { to: "/research", label: "Research" },
+  { to: "/experience", label: "Experience" },
+  { to: "/projects", label: "Projects" },
+  { to: "/#contact", label: "Contact" },
 ];
 
 export const Footer = () => {
@@ -21,9 +24,9 @@ export const Footer = () => {
         <div className="flex flex-col md:flex-row items-center justify-between gap-8">
           {/* Logo & Copyright */}
           <div className="text-center md:text-left">
-            <a href="#" className="text-xl font-bold tracking-tight">
+            <Link to="/" className="text-xl font-bold tracking-tight">
               NH<span className="text-primary">.</span>
-            </a>
+            </Link>
             <p className="text-sm text-muted-foreground mt-2">
               © {currentYear} Nam Hoang. All rights reserved.
             </p>
@@ -32,13 +35,13 @@ export const Footer = () => {
           {/* Links */}
           <nav className="flex flex-wrap justify-center gap-6">
             {footerLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
+              <Link
+                key={link.to}
+                to={link.to}
                 className="text-sm text-muted-foreground hover:text-foreground transition-colors"
               >
                 {link.label}
-              </a>
+              </Link>
             ))}
           </nav>
 
