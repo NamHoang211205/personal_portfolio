@@ -6,9 +6,17 @@ const projects = [
   {
     title: "AI-Powered Tarot Reading Platform",
     description: "Full-stack Next.js 16 + TypeScript app delivering interactive tarot readings across three spread formats, backed by a 78-card PostgreSQL database. Prompt-grounded Claude API workflows stream real-time interpretations constrained to stored card meanings, with 3D card-flip interactions, an animated SVG zodiac wheel, and Auth.js authentication enforcing per-user data isolation.",
+    image: "/projects/Tarotweb.png",
     tags: ["Next.js", "TypeScript", "PostgreSQL", "Claude API", "Auth.js"],
     link: "/projects/Tarotweb.png",
     github: "https://github.com/NamHoang211205/tarotweb",
+  },
+  {
+    title: "Astronaut Careers & Diversity Analysis",
+    description: "Data analysis in R of 1,277 spaceflight mission records (1961–2019), reshaped into mission and astronaut tables and deduplicated to 565 astronauts by name + birth year. Built summary statistics and 14 ggplot2 charts comparing military vs. civilian mission counts and women's share of spaceflight. Findings: the military–civilian gap was small (2.31 vs. 2.20 missions) and reversed by nationality; women's seat share peaked at ~15% in the 1990s, then settled near ~13%.",
+    tags: ["R", "tidyverse", "ggplot2", "R Markdown"],
+    link: "#",
+    github: "#",
   },
   {
     title: "GuardianHelm – Edge AI Fall Detection",
@@ -18,9 +26,9 @@ const projects = [
     github: "https://github.com/NamHoang211205/GuardianHelm",
   },
   {
-    title: "Discord-Based RAG Teaching Assistant",
-    description: "Discord-native RAG system delivering real-time, course-aware Q&A. LangChain + Ollama workflows ground LLM answers in uploaded course documents, with a React + TypeScript dashboard for document upload, preview, ingestion tracking, and knowledge base management.",
-    tags: ["Python", "LangChain", "Ollama", "React", "TypeScript"],
+    title: "Dual-Model RAG Teaching Assistant (Discord)",
+    description: "Local dual-model RAG system for real-time, course-aware Q&A on Discord: an orchestrator model refines queries and runs hybrid BM25 + dense retrieval with RRF and reranking, and a generator model writes the grounded answer. Includes a MinIO → chunking → embeddings → Qdrant ingestion pipeline and a React + TypeScript dashboard tracking six ingestion stages. Best model pairing reached 0.79 mean accuracy on a 20-question course benchmark. Published at CCSC Eastern 2026.",
+    tags: ["Python", "LangChain", "Ollama", "Qdrant", "MinIO", "React", "TypeScript"],
     link: "#",
     github: "https://github.com/WCU-AIR/tm_discord_rag",
   },

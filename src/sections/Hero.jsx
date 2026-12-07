@@ -15,9 +15,13 @@ const skills = [
   "React",
   "Next.js",
   "SQL",
+  "R",
+  "PostgreSQL",
   "PySpark",
   "Microsoft Fabric",
   "LangChain",
+  "Qdrant",
+  "Claude API",
   "Qualcomm AI Hub",
   "Tailwind CSS",
 ];

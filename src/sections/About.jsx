@@ -14,7 +14,7 @@ const highlights = [
   {
     icon: Bot,
     title: "AI & Research",
-    description: "Built a Discord RAG teaching assistant using LangChain and Ollama, grounding LLM responses in course documents for university students.",
+    description: "Co-built a dual-model RAG teaching assistant for Discord with West Chester University faculty — published in The Journal of Computing Sciences in Colleges (CCSC Eastern 2026).",
   },
   {
     icon: Globe,
@@ -45,10 +45,10 @@ export const About = () => {
 
           <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
             <p>
-              I'm a senior Computer Science student at Oberlin College (graduating May 2027). I started out building front-ends with React and Vue, and I've since grown toward the systems behind them — data, machine learning, and AI.
+              I'm a senior Computer Science student at Oberlin College (Minor in Mathematics, AI Concentration — graduating May 2027). I started out building front-ends with React and Vue, and I've since grown toward the systems behind them — data, machine learning, and AI.
             </p>
             <p>
-              This year I built an AI-assisted reporting pipeline on Microsoft Fabric at VNDirect, led a team deploying a fall-detection model on a Qualcomm edge device, and built a RAG teaching assistant with LangChain.
+              This year I built an AI-assisted reporting pipeline on Microsoft Fabric at VNDirect, led a team deploying a fall-detection model on a Qualcomm edge device, and co-authored a paper on a dual-model RAG system for grounded student support. This winter I'm joining Oberlin Undergraduate Research as a Data Systems Intern.
             </p>
             <p>
               I'm most excited by work that takes AI out of the notebook and into real products — whether that runs in the cloud, in a browser, or on a device in someone's hands.
